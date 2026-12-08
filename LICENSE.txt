@@ -1,0 +1,43 @@
+Local Dev Hub — Freeware Licence
+Copyright (c) 2026 Cycle Creative Solutions. All rights reserved.
+
+Local Dev Hub is free to use. It is not open-source software.
+
+1. What you may do
+   You may download, install and use Local Dev Hub, free of charge, on any number of
+   computers, for personal, educational and commercial work. You may share the official,
+   unmodified installer, portable build and Android app with other people, provided you do
+   not charge for them and you keep this licence with them.
+
+2. What you may not do
+   You may not sell, rent or sublicense Local Dev Hub; modify it, or decompile, disassemble
+   or reverse engineer it, except where the law gives you that right regardless of this
+   licence; remove or change its name, logo or notices; or distribute a modified version or
+   present it as your own work.
+
+3. Ownership
+   The source code is not published and is not licensed to you. All rights in Local Dev Hub
+   that this licence does not expressly grant stay with Cycle Creative Solutions.
+
+4. Software from other authors
+   Local Dev Hub runs, bundles or downloads software written by others, including PHP,
+   MariaDB, phpMyAdmin, Adminer, PostgreSQL, MongoDB, Composer, Electron and the Archivo and
+   JetBrains Mono typefaces. Each of these stays under its own licence, set by its own
+   authors, and this licence does not change or replace any of them. See the links in the
+   README for where each one comes from.
+
+5. Made for development
+   Local Dev Hub is a tool for developing on your own computer. The database servers it
+   starts listen on this computer only and have no password. Do not use it to host a
+   public or production service.
+
+6. No warranty
+   LOCAL DEV HUB IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. TO THE EXTENT THE LAW ALLOWS, THE AUTHORS ARE NOT LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, INCLUDING LOSS OF DATA.
+   KEEP BACKUPS OF YOUR PROJECTS AND DATABASES.
+
+7. Ending
+   This licence ends automatically if you break its terms. When it ends, stop using Local
+   Dev Hub and delete your copies.

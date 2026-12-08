@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Dev Hub — you write the code, it runs the local servers</title>
+<meta name="description" content="A free Windows app that runs every local project and database for you. It finds the apps you just built, keeps them filed on their own ports, and lets your AI tools drive it — all on your PC, from official builds only.">
+<meta property="og:title" content="Local Dev Hub — you write the code, it runs the local servers">
+<meta property="og:description" content="Free for Windows. Finds your new apps, keeps every project and database organized, and works with your AI tools. No Docker, no account.">
+<meta property="og:image" content="https://alimahy.github.io/Local-Dev-Hub-ldh-/img/dashboard-grid.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><img src="logo.svg" alt=""> Local Dev Hub</a>
+    <div class="nav-links">
+      <a href="#finds">Finds your apps</a>
+      <a href="#ai">AI &amp; CLI</a>
+      <a href="#safe">Safe &amp; current</a>
+      <a href="#network">Network</a>
+      <a href="#phone">Phone</a>
+      <a href="#features">All features</a>
+      <a class="btn btn-gold" href="#download">Download</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="kicker">Free for Windows · no Docker · no account</div>
+    <h1>You write the code. The hub runs the servers<span class="dot">.</span></h1>
+    <p class="lead">
+      Local Dev Hub runs every project and database on your PC, each on its own saved address. It finds the apps you just built,
+      keeps them filed in one place, and lets your AI tools start them and read their logs. You stay on your code and your data.
+    </p>
+    <div class="btns">
+      <a class="btn btn-gold" href="#download">Download for Windows</a>
+      <a class="btn" href="#video">Watch the video</a>
+    </div>
+    <p class="hero-meta">Windows 10 / 11 · PHP, MariaDB, phpMyAdmin and Adminer included · free to use</p>
+
+    <figure class="hero-shot">
+      <div class="shot"><img src="img/dashboard-grid.png" width="2360" height="1520" alt="The Local Dev Hub dashboard: four running projects in PHP, Node and Python, two stopped ones in Go and .NET, and three apps found on this PC that have not been added yet."></div>
+    </figure>
+  </div>
+</header>
+
+<section id="finds">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">Work freely</div>
+      <h2>Build anywhere. It finds your new apps<span class="dot">.</span></h2>
+      <p>
+        Vibe coding leaves folders everywhere. The hub lists app folders it has not seen yet under <strong>Found on this PC</strong>:
+        the ones you built with Claude Code, Codex, Cursor, VS Code, Windsurf, Antigravity, Kiro or Trae, and anything in your workspace folder.
+      </p>
+      <ul class="checks">
+        <li>Press play on a found app and it is added, given a port and started.</li>
+        <li>The language is read from the folder, so the right start command is already filled in.</li>
+        <li>A server you started in a terminal shows up too, and can be saved as a project on the port it already uses.</li>
+        <li>It only reads. Nothing is added, moved or changed until you click.</li>
+      </ul>
+    </div>
+    <figure>
+      <div class="shot"><img src="img/dashboard-list.png" width="2360" height="1520" loading="lazy" alt="List view: each project with its address, start command and folder, followed by apps built with Claude Code that are not added yet."></div>
+      <figcaption>List view. Every project has its own address, and new apps wait below until you add them.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="organized">
+  <div class="wrap split flip">
+    <div>
+      <div class="kicker">Filed and organized</div>
+      <h2>Every project in its place, and none of them lost<span class="dot">.</span></h2>
+      <p>
+        Each project keeps one saved port that never collides with another project, a database or a program that already holds it.
+        Click a project to see what it is, what it is built with and how it starts. The hub works that out by reading a few small files,
+        without running anything.
+      </p>
+      <ul class="checks">
+        <li><strong>Remove can be undone.</strong> Removed projects stay in Settings until you delete them for good. Your files are never touched.</li>
+        <li><strong>The project list is backed up daily</strong>, and the last ten copies are kept.</li>
+        <li><strong>Moved a folder?</strong> The hub looks for it and offers to relink it.</li>
+        <li><strong>Warnings before things break:</strong> missing folders, risky locations such as Temp or Downloads, and busy ports, each with a one-click fix.</li>
+      </ul>
+    </div>
+    <figure>
+      <div class="shot"><img src="img/details.png" width="2360" height="1520" loading="lazy" alt="The details panel for a Node project: its description, address, port, type, start command and folder, with buttons for stop, open, edit, folder, VS Code, terminal and logs."></div>
+      <figcaption>The details panel. Description, address, start command and shortcuts for one project.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="databases">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">Databases</div>
+      <h2>Four databases, ready when your code needs them<span class="dot">.</span></h2>
+      <p>
+        <strong>MariaDB</strong> is included and starts by itself when a PHP project starts. <strong>SQLite</strong> is built in.
+        <strong>PostgreSQL</strong> and <strong>MongoDB</strong> install with one click, and nothing is downloaded until you ask.
+      </p>
+      <ul class="checks">
+        <li>Each engine shows its connection string, ready to copy.</li>
+        <li>phpMyAdmin and Adminer are included, with one-click sign-in.</li>
+        <li>Import a <code>.sql</code> file and the database is created for you.</li>
+        <li>Every engine listens on this PC only. They are for development and have no password.</li>
+      </ul>
+    </div>
+    <figure>
+      <div class="shot"><img src="img/databases.png" width="2360" height="1520" loading="lazy" alt="The Databases page: MariaDB running on port 3306 with its connection string, PostgreSQL and MongoDB with install buttons, and SQLite ready with no server."></div>
+    </figure>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap split flip">
+    <div>
+      <div class="kicker">AI tools and the command line</div>
+      <h2>Any AI can call it. You decide which<span class="dot">.</span></h2>
+      <p>
+        Connect an AI app from <strong>Settings → Integrations</strong> with one click. From then on it can list your projects, start and stop them,
+        read their error logs, add a folder and work with your databases, through 18 tools.
+      </p>
+      <p>
+        One-click connection for <strong>Claude Desktop, Claude Code, Codex, VS Code, Cursor, Google Antigravity, Qwen Code, Gemini CLI</strong> and <strong>Windsurf</strong>.
+        Any agent that can run a shell command can use the <code>ldh</code> command instead, and <code>--json</code> gives it output it can read.
+      </p>
+      <ul class="checks">
+        <li><strong>It stays on your PC.</strong> The connection is a Windows pipe that only your own account can write to. There is no cloud service and no account.</li>
+        <li><strong>An AI cannot drop a database.</strong> That exists only in <code>ldh</code>, and you must type the database name twice.</li>
+        <li><strong>An AI cannot make the hub run a command of its own.</strong> It can only start projects with the commands the hub detected.</li>
+        <li>One switch in Settings turns all outside access off.</li>
+      </ul>
+    </div>
+    <div class="term" role="img" aria-label="Examples of the ldh command">
+      <div class="term-bar"><i></i><i></i><i></i><span>ANY TERMINAL</span></div>
+      <pre class="term-body"><span class="d"># what is running?</span>
+<span class="c">ldh</span> status
+
+<span class="d"># serve the folder you are in</span>
+<span class="c">ldh</span> add .
+
+<span class="d"># start by name; returns when it is serving</span>
+<span class="c">ldh</span> start storefront
+<span class="c">ldh</span> logs storefront --tail 50
+
+<span class="d"># databases</span>
+<span class="c">ldh</span> db start postgres
+<span class="c">ldh</span> mysql import dump.sql
+<span class="c">ldh</span> mysql export shop backup.sql
+
+<span class="d"># for scripts and AI agents</span>
+<span class="c">ldh</span> projects --json</pre>
+    </div>
+  </div>
+</section>
+
+<section id="safe">
+  <div class="wrap">
+    <div class="kicker">Safe and up to date</div>
+    <h2>Official builds, checked before they run<span class="dot">.</span></h2>
+    <p class="lead">
+      The hub downloads from a fixed list of hosts and refuses any other address, including a redirect to one. Every download is checked
+      before it is used. Updates install next to the version you have, so a failed update leaves the working one in place.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>What</th><th>Where it comes from</th><th>How it is checked</th></tr></thead>
+        <tbody>
+          <tr><th>Local Dev Hub</th><td>This project's GitHub Releases</td><td>SHA-512; an installer that cannot be verified is never run</td></tr>
+          <tr><th>PHP 8.1 – 8.5</th><td>Official Windows builds from <code>php.net</code></td><td>SHA-256</td></tr>
+          <tr><th>MariaDB</th><td><code>mariadb.org</code> downloads and archive</td><td>SHA-256</td></tr>
+          <tr><th>phpMyAdmin</th><td><code>phpmyadmin.net</code></td><td>SHA-256</td></tr>
+          <tr><th>PostgreSQL</th><td>Official server binaries, as packaged by zonky on Maven Central</td><td>SHA-256</td></tr>
+          <tr><th>MongoDB</th><td>MongoDB Community Server from <code>mongodb.org</code></td><td>CRC-32 of the unpacked file</td></tr>
+          <tr><th>Composer</th><td><code>getcomposer.org</code></td><td>SHA-256</td></tr>
+          <tr><th>Node, Python, .NET, Ruby, Go, Deno</th><td>Installed for you with <code>winget</code>, Windows' own package manager</td><td>By winget</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="split" style="margin-top:56px">
+      <div>
+        <h3>Staying current takes one click</h3>
+        <p>
+          <strong>Settings → Updates &amp; versions</strong> shows the version you have and the latest one for the app, PHP, MariaDB, phpMyAdmin, Adminer and each database.
+          The hub checks shortly after launch and twice a day, and tells you when an app update or a PHP or MariaDB patch is out.
+        </p>
+        <ul class="checks">
+          <li>Run a different PHP version per project.</li>
+          <li>A MariaDB update keeps your data.</li>
+          <li>MariaDB is shut down cleanly when you quit, and when Windows shuts down.</li>
+          <li>No telemetry. The hub contacts the hosts above for updates and nothing else.</li>
+        </ul>
+      </div>
+      <figure>
+        <div class="shot"><img src="img/updates.png" width="2360" height="1520" loading="lazy" alt="The Updates and versions page listing the app, PHP, MariaDB, phpMyAdmin, Adminer and database engines with their current versions."></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="network">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">Local network and servers</div>
+      <h2>It also finds what is running around you<span class="dot">.</span></h2>
+      <p>
+        <strong>The network finder</strong> lists web apps on other machines on your Wi-Fi or LAN: a teammate's dev server, a NAS, a VM, a router page.
+        Each one appears with its title and icon, ready to open.
+      </p>
+      <ul class="checks">
+        <li><strong>Gentle by design.</strong> Every 15 minutes it checks only devices your PC already knows. A full sweep runs only when you press Scan now.</li>
+        <li><strong>Local servers started elsewhere</strong> (a terminal, XAMPP, Python) are detected, with a notification.</li>
+        <li><strong>Remote servers and VPS.</strong> Keep your hosted sites next to the local ones, with status and response time checked every two minutes.</li>
+        <li><strong>Deploy over SSH</strong> with a backup of the previous version, a dry run and one-click rollback.</li>
+      </ul>
+    </div>
+    <figure>
+      <div class="shot"><img src="img/settings-detect.png" width="2360" height="1520" loading="lazy" alt="Detection settings: detect local servers, notify on new servers, find apps on this PC and scan the local network, each with its own switch."></div>
+      <figcaption>Each kind of detection has its own switch.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="phone">
+  <div class="wrap">
+    <div class="kicker">Optional</div>
+    <h2>A viewer for your Android phone<span class="dot">.</span></h2>
+    <p class="lead">
+      If you want it, install the small Android app and pair it with a QR code. Your phone on the same Wi-Fi then shows your projects,
+      starts and stops them, follows their logs and opens the running sites on a real phone screen.
+    </p>
+    <div class="grid">
+      <div class="card"><span class="tag">Off by default</span><h3>Nothing listens until you turn it on</h3><p>Phone access is a switch in Settings → Integrations. Only phones you pair can connect, and each one can be removed.</p></div>
+      <div class="card"><span class="tag">A viewer, by design</span><h3>A phone cannot change anything</h3><p>It can start, stop and restart projects and read their details and logs. It cannot add, remove or edit a project, run a command or touch a database.</p></div>
+      <div class="card"><span class="tag">No app needed</span><h3>Or use the phone's browser</h3><p>The same screens open in any phone browser at the address shown in Settings. Use it on Wi-Fi you trust: traffic is plain HTTP.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <div class="wrap">
+    <div class="kicker">One minute</div>
+    <h2>See it run<span class="dot">.</span></h2>
+    <div class="video">
+      <video controls preload="metadata" poster="video/poster.jpg">
+        <source src="video/local-dev-hub.mp4" type="video/mp4">
+        <a href="video/local-dev-hub.mp4">Download the video</a>
+      </video>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="kicker">Everything inside</div>
+    <h2>All the features<span class="dot">.</span></h2>
+    <div class="pills">
+      <span class="pill on">PHP 8.1–8.5</span><span class="pill on">Laravel</span><span class="pill on">Node.js</span><span class="pill on">Python</span>
+      <span class="pill on">.NET</span><span class="pill on">Ruby</span><span class="pill on">Go</span><span class="pill on">Deno</span><span class="pill on">Custom command</span>
+      <span class="pill">MariaDB</span><span class="pill">PostgreSQL</span><span class="pill">MongoDB</span><span class="pill">SQLite</span>
+    </div>
+    <div class="grid">
+      <div class="card"><span class="tag">Projects</span><h3>Eight runtimes, detected from the folder</h3><p>PHP and static HTML, Laravel, Node, Python, .NET, Ruby, Go and Deno, or any command you type. Each project gets a saved, conflict-free port.</p></div>
+      <div class="card"><span class="tag">Dashboard</span><h3>List or icon grid</h3><p>Each site shows its own favicon, live status and address. Logs are kept for when something fails.</p></div>
+      <div class="card"><span class="tag">Discovery</span><h3>Found on this PC</h3><p>App folders built with AI coding tools and editors, and folders in your workspace, listed until you add or hide them.</p></div>
+      <div class="card"><span class="tag">Discovery</span><h3>Detected servers</h3><p>Servers started outside the hub appear on their own and can be saved as projects on the port they use.</p></div>
+      <div class="card"><span class="tag">Discovery</span><h3>Network finder</h3><p>Web apps on other machines on your network, found with a light check that will not disturb your Wi-Fi.</p></div>
+      <div class="card"><span class="tag">Details</span><h3>Click an app to see what it is</h3><p>Description, stack, address, start command, version, git branch and the settings it expects, read without running it.</p></div>
+      <div class="card"><span class="tag">Safety net</span><h3>Projects cannot get lost</h3><p>Undoable remove, a daily backup of the project list, moved-folder relinking and health warnings with one-click fixes.</p></div>
+      <div class="card"><span class="tag">Databases</span><h3>MariaDB, PostgreSQL, MongoDB, SQLite</h3><p>Start, stop and auto-start each engine. Connection strings, phpMyAdmin, Adminer, and SQL import and export.</p></div>
+      <div class="card"><span class="tag">PHP</span><h3>Several PHP versions side by side</h3><p>Install any official 8.1–8.5 build and pin one to each project. Composer is set up for you.</p></div>
+      <div class="card"><span class="tag">Setup</span><h3>A first-run wizard</h3><p>Pick your languages and databases. Missing ones are installed for you with winget.</p></div>
+      <div class="card"><span class="tag">AI</span><h3>18 tools for AI apps</h3><p>A built-in MCP server with one-click connect, a connection test and a repair button for nine AI apps and editors. Ollama is detected.</p></div>
+      <div class="card"><span class="tag">Command line</span><h3>The ldh command</h3><p>Status, add, start, stop, restart, logs, databases, SQL import and export, with <code>--json</code> for scripts. On PATH after install.</p></div>
+      <div class="card"><span class="tag">For other tools</span><h3>A local API</h3><p>An HTTP API on this PC only, a discovery file, <code>localdevhub://</code> links and an optional “Open with Local Dev Hub” entry in File Explorer.</p></div>
+      <div class="card"><span class="tag">GitHub</span><h3>Clone and run, commit and push</h3><p>Sign in, clone a repo straight into a running project, then commit, pull, push and publish from the dashboard.</p></div>
+      <div class="card"><span class="tag">Remote</span><h3>Your servers and VPS</h3><p>Sites on your own servers with live status. The hub can list servers already set up on this PC and scan one over SSH for the sites it hosts.</p></div>
+      <div class="card"><span class="tag">Deploy</span><h3>Upload with a way back</h3><p>Deploy a project over SSH. The previous version is kept as a backup, with a dry run first and one-click rollback.</p></div>
+      <div class="card"><span class="tag">Phone</span><h3>Android viewer</h3><p>Optional. Pair with a QR code, then see, start and open your projects from a phone on the same Wi-Fi.</p></div>
+      <div class="card"><span class="tag">Updates</span><h3>One page for every version</h3><p>The app, PHP, MariaDB, phpMyAdmin, Adminer and the database engines, each with current and latest version and a one-click update.</p></div>
+      <div class="card"><span class="tag">Light</span><h3>Lives in the tray</h3><p>Native Windows processes, started only when you ask. Close the window and your servers keep running; the tray icon shows a green dot.</p></div>
+      <div class="card"><span class="tag">Diagnostics</span><h3>A log that says what happened</h3><p>Every start, stop, failure and fix is written to a readable log, with MariaDB's own output kept beside it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <div class="kicker">Get it</div>
+    <h2>Free to use<span class="dot">.</span></h2>
+    <p class="lead">
+      Windows 10 or 11, 64-bit. The installer includes PHP, MariaDB, phpMyAdmin and Adminer, so there is nothing else to set up.
+      After that the app updates itself from this page's releases.
+    </p>
+    <div class="dl">
+      <div class="card main">
+        <span class="tag">Recommended</span>
+        <h3>Installer</h3>
+        <p>Installs for your account, adds the <code>ldh</code> command and keeps itself up to date.</p>
+        <a class="btn btn-gold" href="https://github.com/alimahy/Local-Dev-Hub-ldh-/releases/latest">Download for Windows</a>
+      </div>
+      <div class="card">
+        <span class="tag">No install</span>
+        <h3>Portable</h3>
+        <p>One file you can run from anywhere. It does not add the <code>ldh</code> command or connect AI apps.</p>
+        <a class="btn" href="https://github.com/alimahy/Local-Dev-Hub-ldh-/releases/latest">Get the portable build</a>
+      </div>
+      <div class="card">
+        <span class="tag">Optional · Android 8+</span>
+        <h3>Phone viewer</h3>
+        <p>A preview build of the Android app, as an APK on the same releases page. You install it by hand.</p>
+        <a class="btn" href="https://github.com/alimahy/Local-Dev-Hub-ldh-/releases/latest">Get the APK</a>
+      </div>
+    </div>
+    <div class="note">
+      <p><strong>Windows may show “Windows protected your PC”.</strong> The installer is not code-signed yet. Choose <strong>More info → Run anyway</strong>.
+      You can check your download against the SHA-512 in <code>latest.yml</code> on the releases page.</p>
+    </div>
+    <p class="muted" style="margin-top:24px">
+      Local Dev Hub is freeware: free for personal and commercial use, and not open source. See the
+      <a href="https://github.com/alimahy/Local-Dev-Hub-ldh-/blob/main/LICENSE.txt">licence</a>.
+      PHP, MariaDB, phpMyAdmin, Adminer, PostgreSQL and MongoDB belong to their own authors and keep their own licences.
+      It is a development tool; do not use it to host a public site.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <a class="brand" href="#top"><img src="logo.svg" alt=""> Local Dev Hub</a>
+    <div class="foot-links">
+      <a href="https://github.com/alimahy/Local-Dev-Hub-ldh-/releases">Releases</a>
+      <a href="https://github.com/alimahy/Local-Dev-Hub-ldh-/blob/main/CHANGELOG.md">Changelog</a>
+      <a href="https://github.com/alimahy/Local-Dev-Hub-ldh-/issues">Report a problem</a>
+      <a href="https://github.com/alimahy/Local-Dev-Hub-ldh-/blob/main/LICENSE.txt">Licence</a>
+    </div>
+    <span class="muted">Freeware · © 2026 Cycle Creative Solutions</span>
+  </div>
+</footer>
+
+</body>
+</html>
