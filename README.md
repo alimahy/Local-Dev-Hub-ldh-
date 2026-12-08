@@ -15,6 +15,10 @@ keeps them filed on their own ports, and lets your AI tools drive it. Everything
 
 </div>
 
+## Watch it in 30 seconds
+
+<a href="https://alimahy.github.io/Local-Dev-Hub-ldh-/#video"><img src="docs/video/poster.jpg" alt="Play the 30-second video: You write the code. The hub runs the servers." width="720"></a>
+
 ## Download
 
 Windows 10 or 11, 64-bit. Get the files from the [latest release](https://github.com/alimahy/Local-Dev-Hub-ldh-/releases/latest).
